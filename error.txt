@@ -1,0 +1,1090 @@
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 112 max= 511 avg= 293.2
+[SOUND] pin 35 min= 292 max= 308 avg= 302.2
+[SOUND] best pin: 34 spread= 399 avg= 293
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 0 avg= 0.0
+[SOUND] pin 35 min= 291 max= 307 avg= 300.3
+[SOUND] best pin: 35 spread= 16 avg= 300
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 35
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 1049 avg= 259.2
+[SOUND] pin 35 min= 281 max= 303 avg= 295.6
+[SOUND] best pin: 34 spread= 1049 avg= 259
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 0 avg= 0.0
+[SOUND] pin 35 min= 294 max= 304 avg= 298.6
+[SOUND] best pin: 35 spread= 10 avg= 298
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 35
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 218 max= 1635 avg= 751.5
+[SOUND] pin 35 min= 289 max= 307 avg= 297.4
+[SOUND] best pin: 34 spread= 1417 avg= 751
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 1725 max= 2163 avg= 1789.0
+[SOUND] pin 35 min= 291 max= 302 avg= 296.4
+[SOUND] best pin: 34 spread= 438 avg= 1789
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 0 avg= 0.0
+[SOUND] pin 35 min= 294 max= 299 avg= 296.9
+[SOUND] best pin: 35 spread= 5 avg= 296
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 35
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 914 avg= 131.0
+[SOUND] pin 35 min= 293 max= 303 avg= 296.5
+[SOUND] best pin: 34 spread= 914 avg= 131
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 394 max= 1047 avg= 699.1
+[SOUND] pin 35 min= 293 max= 302 avg= 297.1
+[SOUND] best pin: 34 spread= 653 avg= 699
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 0 avg= 0.0
+[SOUND] pin 35 min= 287 max= 303 avg= 296.9
+[SOUND] best pin: 35 spread= 16 avg= 296
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 35
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 134 avg= 13.4
+[SOUND] pin 35 min= 278 max= 303 avg= 296.3
+[SOUND] best pin: 34 spread= 134 avg= 13
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 174 max= 384 avg= 200.6
+[SOUND] pin 35 min= 293 max= 299 avg= 296.4
+[SOUND] best pin: 34 spread= 210 avg= 200
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 0 avg= 0.0
+[SOUND] pin 35 min= 289 max= 304 avg= 295.0
+[SOUND] best pin: 35 spread= 15 avg= 295
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 35
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 186 max= 384 avg= 273.6
+[SOUND] pin 35 min= 290 max= 301 avg= 295.3
+[SOUND] best pin: 34 spread= 198 avg= 273
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 1524 max= 1965 avg= 1586.4
+[SOUND] pin 35 min= 289 max= 301 avg= 294.2
+[SOUND] best pin: 34 spread= 441 avg= 1586
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 499 max= 1312 avg= 673.4
+[SOUND] pin 35 min= 290 max= 299 avg= 294.1
+[SOUND] best pin: 34 spread= 813 avg= 673
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 0 avg= 0.0
+[SOUND] pin 35 min= 290 max= 301 avg= 296.0
+[SOUND] best pin: 35 spread= 11 avg= 296
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 35
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 1403 max= 1890 avg= 1483.4
+[SOUND] pin 35 min= 289 max= 300 avg= 293.4
+[SOUND] best pin: 34 spread= 487 avg= 1483
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 0 avg= 0.0
+[SOUND] pin 35 min= 289 max= 297 avg= 293.0
+[SOUND] best pin: 35 spread= 8 avg= 293
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 35
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 1530 max= 2144 avg= 1677.1
+[SOUND] pin 35 min= 291 max= 302 avg= 293.4
+[SOUND] best pin: 34 spread= 614 avg= 1677
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 270 max= 799 avg= 521.2
+[SOUND] pin 35 min= 293 max= 300 avg= 295.9
+[SOUND] best pin: 34 spread= 529 avg= 521
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 0 max= 74 avg= 7.4
+[SOUND] pin 35 min= 291 max= 308 avg= 295.9
+[SOUND] best pin: 34 spread= 74 avg= 7
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+[DHT lib] pin 32 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 32 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 27 low_us= -1 high_us= -2
+[DHT lib] pin 27 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 27 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 26 low_us= -1 high_us= -2
+[DHT lib] pin 26 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 26 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 25 low_us= -2 high_us= -1
+[DHT lib] pin 25 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 25 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT scan] no working DHT pin found
+
+=== Sound ADC Scan ===
+[SOUND] pin 34 min= 425 max= 610 avg= 476.9
+[SOUND] pin 35 min= 292 max= 303 avg= 295.0
+[SOUND] best pin: 34 spread= 185 avg= 476
+
+[SKIP] API probe skipped (wifi or sensor not ready)
+
+[Result] Suggested pins:
+DHT_PIN = not found
+SOUND_PIN = 34
+
+Re-running debugger in 8 seconds...
+
+
+==========================
+UrbanSense One-file Debug
+==========================
+[WiFi] already connected: 192.168.1.51
+[NTP] sync ok
+
+=== DHT Scan ===
+[DHT probe] pin 4 low_us= -2 high_us= -1
+[DHT lib] pin 4 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 4 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 33 low_us= -2 high_us= -1
+[DHT lib] pin 33 attempt 1 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 2 failed: [Errno 116] ETIMEDOUT
+[DHT lib] pin 33 attempt 3 failed: [Errno 116] ETIMEDOUT
+[DHT probe] pin 32 low_us= -2 high_us= -1
+

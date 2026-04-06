@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UrbanSense Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Bangkok BTS Crowd Estimation</p>
+      <h1>UrbanSense Control Panel</h1>
+      <p class="subtitle">
+        One-device IoT monitoring with 1-minute sampling. Tracks temperature, humidity,
+        and ambient sound to estimate station crowd level.
+      </p>
+    </div>
+    <div class="hero-meta">
+      <span id="last-refresh">Last refresh: --</span>
+      <button id="refresh-btn" type="button">Refresh Data</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid metrics-grid">
+      <article class="card metric-card">
+        <h2>Estimated Crowd Level</h2>
+        <p id="crowd-level" class="metric-xl">--</p>
+        <p id="crowd-score" class="metric-sub">Score: --</p>
+      </article>
+
+      <article class="card metric-card">
+        <h2>Temperature</h2>
+        <p id="temperature" class="metric-xl">--</p>
+        <p class="metric-sub">Celsius</p>
+      </article>
+
+      <article class="card metric-card">
+        <h2>Humidity</h2>
+        <p id="humidity" class="metric-xl">--</p>
+        <p class="metric-sub">Relative humidity</p>
+      </article>
+
+      <article class="card metric-card">
+        <h2>Sound (Raw)</h2>
+        <p id="sound-raw" class="metric-xl">--</p>
+        <p id="sound-db" class="metric-sub">~ -- dB</p>
+      </article>
+    </section>
+
+    <section class="grid details-grid">
+      <article class="card">
+        <h2>Live Context</h2>
+        <ul class="plain-list">
+          <li><strong>Station:</strong> <span id="station-id">--</span></li>
+          <li><strong>Device:</strong> <span id="device-id">--</span></li>
+          <li><strong>Timestamp:</strong> <span id="source-timestamp">--</span></li>
+          <li><strong>Rush Hour:</strong> <span id="rush-hour">--</span></li>
+          <li><strong>Firmware:</strong> <span id="firmware-version">--</span></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Collection Progress</h2>
+        <ul class="plain-list">
+          <li><strong>Total Rows:</strong> <span id="total-rows">--</span></li>
+          <li><strong>First Record:</strong> <span id="first-record">--</span></li>
+          <li><strong>Latest Record:</strong> <span id="latest-record">--</span></li>
+          <li><strong>Avg Temp:</strong> <span id="avg-temp">--</span></li>
+          <li><strong>Avg Humidity:</strong> <span id="avg-humidity">--</span></li>
+          <li><strong>Avg Sound Raw:</strong> <span id="avg-sound">--</span></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Proposal Tracking</h2>
+        <ul class="plain-list">
+          <li><strong>Sampling Interval:</strong> 1 minute</li>
+          <li><strong>Rush Windows:</strong> 07:00-09:00 and 16:00-19:00</li>
+          <li><strong>Primary Sensors:</strong> KY-015, KY-038</li>
+          <li><strong>Target Output:</strong> Low / Medium / High</li>
+          <li><strong>Expected Rows/Day:</strong> 1440</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Recent Readings (latest 20)</h2>
+        <small>Pulled from /readings</small>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Timestamp</th>
+              <th>Station</th>
+              <th>Temp (C)</th>
+              <th>Humidity (%)</th>
+              <th>Sound Raw</th>
+              <th>Sound dB Est</th>
+              <th>Rush</th>
+            </tr>
+          </thead>
+          <tbody id="readings-body">
+            <tr><td colspan="7">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Daily Summary (last 14 days)</h2>
+        <small>Useful query from /stats/daily</small>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Rows</th>
+              <th>Avg Temp (C)</th>
+              <th>Avg Humidity (%)</th>
+              <th>Avg Sound Raw</th>
+            </tr>
+          </thead>
+          <tbody id="daily-body">
+            <tr><td colspan="5">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
